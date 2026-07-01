@@ -1,0 +1,13 @@
+deal-tracker/
+│
+├── main.py
+├── config.yaml
+├── notifier.py
+├── requirements.txt
+│
+├── data/
+│   └── prices.json
+│
+└── .github/
+    └── workflows/
+        └── run.yml
