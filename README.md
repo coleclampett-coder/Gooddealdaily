@@ -1,0 +1,2 @@
+# Gooddealdaily
+Daily tracker 
